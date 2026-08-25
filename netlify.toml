@@ -1,0 +1,8 @@
+[build]
+  command = "# No build needed - static site"
+  publish = "public"
+
+[[redirects]]
+  from = "/admin"
+  to = "/admin/index.html"
+  status = 200
